@@ -1,0 +1,13 @@
+{
+  "title": "wiredwp",
+  "description": "WordPress for RightPlace, by wiredwp.",
+  "baseUrl": "https://wiredwp.github.io/channel",
+  "feedLimit": 50,
+  "channel": {
+    "name": "wiredwp",
+    "description": "WordPress for RightPlace, by wiredwp.",
+    "publisher": { "name": "wiredwp", "url": "https://wiredwp.com/" },
+    "thumbnail": "icons/thumbnail.png",
+    "repository": "https://github.com/wiredwp/channel"
+  }
+}
