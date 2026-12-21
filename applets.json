@@ -7,5 +7,14 @@
     "description": "Pair your WordPress sites once and manage them from a project: posts and pages, media, plugins, themes, users, WooCommerce, site files and the WordPress logs, with a dashboard across all your sites.",
     "icon": "icons/wp-core.svg",
     "repository": "https://github.com/wiredwp/wordpressrp"
+  },
+  {
+    "id": "@wiredwp.com/stock-images",
+    "name": "Stock Images",
+    "version": "0.3.0",
+    "summary": "Search free stock photos and import one into a doc, a canvas or WordPress media.",
+    "description": "Search free stock photos from Unsplash, Pexels, Pixabay and Openverse and import one into a doc, a canvas or WordPress media, with its attribution. No API keys needed.",
+    "icon": "icons/stock-images.svg",
+    "repository": "https://github.com/wiredwp/stock-imagesrp"
   }
 ]
