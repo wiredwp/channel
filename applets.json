@@ -11,7 +11,7 @@
   {
     "id": "@wiredwp.com/stock-images",
     "name": "Stock Images",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "summary": "Search free stock photos and import one into a doc, a canvas or WordPress media.",
     "description": "Search free stock photos from Unsplash, Pexels, Pixabay and Openverse and import one into a doc, a canvas or WordPress media, with its attribution. No API keys needed.",
     "icon": "icons/stock-images.svg",
