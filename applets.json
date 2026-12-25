@@ -2,7 +2,7 @@
   {
     "id": "@wiredwp.com/wp-core",
     "name": "WordPress",
-    "version": "1.2.0",
+    "version": "1.5.6",
     "summary": "Pair WordPress sites and manage them from RightPlace.",
     "description": "Pair your WordPress sites once and manage them from a project: posts and pages, media, plugins, themes, users, WooCommerce, site files and the WordPress logs, with a dashboard across all your sites.",
     "icon": "icons/wp-core.svg",
